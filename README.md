@@ -1,59 +1,97 @@
-# ConceitosBasicos
+# 🧮 Calculadora Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.8.
+Este projeto é uma aplicação desenvolvida em **Angular 20**, criada com o **Angular CLI**.  
+O objetivo é demonstrar os **conceitos básicos do framework**, incluindo **componentização, data binding, diretivas e serviços**, por meio da construção de uma **calculadora funcional e responsiva**.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🚀 Tecnologias utilizadas
+
+- **Angular 20**
+- **TypeScript**
+- **SCSS**
+- **RxJS**
+- **Zone.js**
+- **Karma** (testes unitários)
+
+---
+
+## 🧰 Pré-requisitos
+
+Antes de começar, certifique-se de ter instalado:
+
+- [Node.js](https://nodejs.org/) (versão 20 ou superior)
+- [Angular CLI](https://angular.dev/tools/cli) (versão 20.3.8 ou superior)
+
+---
+
+## ⚙️ Instalação
+
+Clone o repositório e instale as dependências:
 
 ```bash
+git clone https://github.com/lvsilvaa/Calculadora-Angular.git
+cd Calculadora-Angular
+npm install
+
+💻 Executando o projeto
+
+Para iniciar o servidor de desenvolvimento:
+
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Acesse no navegador:
 
-## Code scaffolding
+http://localhost:4200/
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+O aplicativo será recarregado automaticamente a cada modificação.
+🏗️ Gerar novos componentes
 
-```bash
-ng generate component component-name
-```
+O Angular CLI oferece ferramentas poderosas de scaffolding.
+Para criar um novo componente:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+ng generate component nome-do-componente
 
-```bash
-ng generate --help
-```
+Outros exemplos:
 
-## Building
+ng generate directive nome-da-diretiva
+ng generate service nome-do-servico
+ng generate pipe nome-do-pipe
 
-To build the project run:
+🧱 Build de produção
 
-```bash
-ng build
-```
+Para gerar uma versão otimizada do app:
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+ng build --configuration production
 
-## Running unit tests
+Os arquivos serão gerados na pasta dist/.
+🧪 Testes
+Unit tests
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Execute os testes unitários com o Karma:
 
-```bash
 ng test
-```
 
-## Running end-to-end tests
+End-to-end (E2E)
 
-For end-to-end (e2e) testing, run:
+O Angular CLI não inclui framework E2E por padrão,
+mas você pode integrar ferramentas como Cypress ou Playwright.
+📂 Estrutura do projeto
 
-```bash
-ng e2e
-```
+src/
+ ┣ app/              # Componentes principais
+ ┣ assets/           # Imagens e recursos estáticos
+ ┣ environments/     # Configurações de ambiente
+ ┣ styles.scss       # Estilos globais
+ ┗ main.ts           # Ponto de entrada da aplicação
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+🧑‍💻 Desenvolvido por
 
-## Additional Resources
+Leonardo Silva
+📧 lvsilvaa
+📜 Licença
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Este projeto é de uso livre para fins educacionais.
+Sinta-se à vontade para clonar, modificar e evoluir conforme desejar 🚀
+
+    Projeto criado com base nos conceitos fundamentais do Angular e boas práticas de desenvolvimento frontend.
